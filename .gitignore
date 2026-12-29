@@ -1,0 +1,25 @@
+# Веса моделей, чекпоинты и токенизаторы
+pretrain_llama_150m/
+qwen25_05b_sft_ru/
+rus_novels_tokenizer/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Исходные датасеты и скачанные репозитории
+RussianNovels/
+*.parquet
+*.json
+*.jsonl
+
+# Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+venv/
+.venv/
+logs/
+runs/
